@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<defs>
+<radialGradient id="g" cx="0.42" cy="0.34" r="0.78"><stop offset="0" stop-color="#ffc06b"/><stop offset="0.62" stop-color="#f7811f"/><stop offset="1" stop-color="#b8420c"/></radialGradient>
+<linearGradient id="p" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ffeedd"/></linearGradient>
+</defs>
+<circle cx="32" cy="32" r="30.5" fill="url(#g)" stroke="#121214" stroke-width="3"/>
+<g transform="translate(32 33) scale(1.13) translate(-32 -31)" fill="url(#p)" stroke="#f07a1c" stroke-width="1.7" stroke-linejoin="round">
+<path d="M32 45 C23 46.5 14 41.5 10.5 32 C19.5 30.5 27.5 35.5 32 45 Z" fill="#ffe4c8"/>
+<path d="M32 45 C41 46.5 50 41.5 53.5 32 C44.5 30.5 36.5 35.5 32 45 Z" fill="#ffe4c8"/>
+<path d="M32 45 C24.5 41.5 20 32 21.5 22 C28 26 31.5 35 32 45 Z" fill="#fff1e2"/>
+<path d="M32 45 C39.5 41.5 44 32 42.5 22 C36 26 32.5 35 32 45 Z" fill="#fff1e2"/>
+<path d="M32 12.5 C39 20.5 39 35.5 32 45 C25 35.5 25 20.5 32 12.5 Z" fill="#ffffff"/>
+</g>
+<path d="M19 52.5 Q32 56 45 52.5" fill="none" stroke="#fff3e4" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

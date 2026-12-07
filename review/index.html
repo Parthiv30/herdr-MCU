@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Herdr MCU · Interactive review</title><link rel="stylesheet" href="review.css">
+<main id="app">
+<aside id="left"><header><span class="lights">● ● ●</span><img id="brand-emblem" class="hero-emblem" alt=""><b>Herdr <em>MCU</em></b></header><section class="list"><h2>Projects</h2><div class="row picked"><img id="project-emblem" class="hero-emblem" alt=""> command-center</div><div class="row"><i>◇</i> design-system</div></section><section class="list crew"><h2>Crew</h2><div class="row"><img src="../mods/mcu-studio/logos/openai.svg" alt=""><div>Codex<small>command-center</small></div><span class="dot"></span></div><div class="row"><img src="../mods/mcu-studio/logos/claude.svg" alt=""><div>Claude Code<small>design-system</small></div></div></section>
+<div id="stage"><button id="memory" aria-label="Open memory breakdown"><span>Memory</span><b id="percent"></b><span class="track"><span id="fill"></span></span></button><canvas id="scene" aria-hidden="true"></canvas><button id="partner" hidden aria-label="Drag Gwen Stacy, or press Space to swing"></button><button id="actor" aria-label="Drag Spider-Man, or press Space to swing"></button></div>
+<label id="sample">Sample memory <input id="ram" type="range" min="0" max="100" value="62"></label></aside>
+<div class="grip" id="lg" role="separator" tabindex="0" aria-label="Resize projects sidebar"></div>
+<section id="work"><header><b class="tab"><i>⌘</i> command-center</b><span class="meta">Local preview · Demo data</span><button id="themes">Characters</button><button id="focus">Focus</button></header>
+<nav id="modes"><button class="active">Build</button><button>Changes</button><button>Activity</button></nav>
+<article id="terminal-frame"><img id="panel-spider" hidden alt="" src="../mods/mcu-studio/hang/frames/v0.00.png"><div class="termhead"><span class="dot"></span> <strong>zsh</strong><span>~/Developer/command-center</span></div><pre id="term"></pre></article><footer><span class="dot"></span> Local workspace <span id="focusInfo"></span></footer></section>
+<div class="grip" id="rg" role="separator" tabindex="0" aria-label="Resize inspector"></div>
+<aside id="right"><nav id="tabs"><button class="active">Session</button><button>Files</button><button>Git</button></nav><div id="panel"></div></aside>
+</main><dialog id="dialog"><form method="dialog"><button aria-label="Close">×</button></form><div id="modal"></div></dialog>
+<script src="host.js"></script><script src="rigs.js"></script><script src="review.js"></script></html>

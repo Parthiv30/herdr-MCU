@@ -1,0 +1,13 @@
+{
+  "place": "none",
+  "title": "Chai Break",
+  "palette": [
+    {
+      "title": "Herdr MCU: Chai Break game (show / hide)",
+      "command": "layout.toggle",
+      "args": { "id": "chai-break" },
+      "words": "game chai modi laser play break tea",
+      "group": "GujjuCoder"
+    }
+  ]
+}

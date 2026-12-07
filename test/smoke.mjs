@@ -79,6 +79,7 @@ for(const name of readdirSync(new URL("../themes/",import.meta.url))){
   const theme=JSON.parse(readFileSync(new URL("../themes/"+name,import.meta.url)));
   assert.equal(theme.ansi.length,16);
 }
-assert.ok(layout.children.find(n=>n.id==="mcu-right"));
-assert.ok(layout.children.find(n=>n.id==="work").children.some(n=>n.id==="work-body"));
+const nodes = node => [node,...(node.children??[]).flatMap(nodes)];
+assert.ok(nodes(layout).some(n=>n.id==="changes"&&n.content.mod==="mcu-studio"));
+assert.ok(nodes(layout).some(n=>n.id==="build-term"&&n.content.tab==="active"));
 console.log("PASS: six mod entry points, layout, palettes, literal-path staging, commit, unstage, branch creation and switching");

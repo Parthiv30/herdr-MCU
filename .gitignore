@@ -1,2 +1,3 @@
 .local-install.json
 __pycache__/
+.local-backups/

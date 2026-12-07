@@ -1,0 +1,186 @@
+{
+  "place": "none",
+  "title": "Herdr MCU",
+  "palette": [
+    {
+      "title": "Herdr MCU: Briefing",
+      "command": "mcu-studio.briefing",
+      "words": "attention queue agents status projects workspace map ports local listeners git review",
+      "group": "Herdr MCU"
+    },
+    {
+      "title": "Herdr MCU: New or resumed Claude session (project folder)",
+      "command": "mcu-studio.launch",
+      "words": "claude resume session new start project root continue",
+      "group": "Herdr MCU"
+    },
+    {
+      "title": "Herdr MCU: Build mode",
+      "command": "layout.select",
+      "args": {
+        "stack": "workbench",
+        "child": "live"
+      },
+      "words": "agent session composer terminal",
+      "group": "Herdr MCU"
+    },
+    {
+      "title": "Herdr MCU: Changes mode",
+      "command": "layout.select",
+      "args": {
+        "stack": "workbench",
+        "child": "review"
+      },
+      "words": "diff review git",
+      "group": "Herdr MCU"
+    },
+    {
+      "title": "Herdr MCU: Activity mode",
+      "command": "layout.select",
+      "args": {
+        "stack": "workbench",
+        "child": "activity"
+      },
+      "words": "timeline history",
+      "group": "Herdr MCU"
+    },
+    {
+      "title": "Herdr MCU: Diff full screen",
+      "command": "mcu-studio.diff-zoom",
+      "words": "diff changes review git compare side by side full screen",
+      "group": "Herdr MCU"
+    },
+    {
+      "title": "Herdr MCU: Memory (what's using RAM)",
+      "command": "mcu-studio.memory",
+      "words": "ram memory processes top kill stop dev server swap",
+      "group": "Herdr MCU"
+    },
+    {
+      "title": "Herdr MCU: Characters (Spider-Man, Gwen Stacy, Dr. Doom, Modi)",
+      "command": "mcu-studio.makda",
+      "words": "mcu spider-man spiderman gwen stacy hide show toggle animation web character dr doom modi laser",
+      "group": "Herdr MCU"
+    },
+    {
+      "title": "Herdr MCU: Modi take-off (play the show)",
+      "command": "mcu-studio.godi-takeoff",
+      "words": "modi takeoff fly bharat mata animation mcu",
+      "group": "Herdr MCU"
+    },
+    {
+      "title": "Herdr MCU: Spider-Man entrance",
+      "command": "mcu-studio.spider-entrance",
+      "words": "spider-man spiderman web swing entrance replay mcu",
+      "group": "Herdr MCU"
+    },
+    {
+      "title": "Herdr MCU: Dr. Doom entrance",
+      "command": "mcu-studio.doom-entrance",
+      "words": "doctor doom entrance replay green flame lightning mcu",
+      "group": "Herdr MCU"
+    },
+    {
+      "command": "mcu-studio.workspace-options",
+      "group": "Herdr MCU",
+      "title": "Herdr MCU: Workspace options",
+      "words": "codex session history ports original herdr motion"
+    },
+    {
+      "title": "Herdr MCU: Lite mode automatic",
+      "command": "mcu-studio.lite-auto",
+      "words": "performance low end laptop smooth battery animations",
+      "group": "Herdr MCU"
+    },
+    {
+      "title": "Herdr MCU: Lite mode on",
+      "command": "mcu-studio.lite-on",
+      "words": "performance low end laptop smooth battery animations",
+      "group": "Herdr MCU"
+    },
+    {
+      "title": "Herdr MCU: Lite mode off",
+      "command": "mcu-studio.lite-off",
+      "words": "performance full animations",
+      "group": "Herdr MCU"
+    },
+    {
+      "title": "Git: Clone",
+      "command": "mcu-studio.git-clone",
+      "words": "clone repository github download copy",
+      "group": "Herdr MCU"
+    },
+    {
+      "title": "Git: Initialize Repository",
+      "command": "mcu-studio.git-init",
+      "words": "init new repository",
+      "group": "Herdr MCU"
+    },
+    {
+      "title": "Git: Fetch",
+      "command": "mcu-studio.git-fetch",
+      "words": "fetch remote",
+      "group": "Herdr MCU"
+    },
+    {
+      "title": "Git: Pull",
+      "command": "mcu-studio.git-pull",
+      "words": "pull",
+      "group": "Herdr MCU"
+    },
+    {
+      "title": "Git: Push",
+      "command": "mcu-studio.git-push",
+      "words": "push",
+      "group": "Herdr MCU"
+    },
+    {
+      "title": "Git: Sync",
+      "command": "mcu-studio.git-sync",
+      "words": "sync pull push",
+      "group": "Herdr MCU"
+    },
+    {
+      "title": "Git: Checkout to\u2026",
+      "command": "mcu-studio.git-checkout",
+      "words": "switch branch checkout",
+      "group": "Herdr MCU"
+    },
+    {
+      "title": "Git: Create Branch\u2026",
+      "command": "mcu-studio.git-branch",
+      "words": "new branch",
+      "group": "Herdr MCU"
+    },
+    {
+      "title": "Git: Merge Branch\u2026",
+      "command": "mcu-studio.git-merge",
+      "words": "merge",
+      "group": "Herdr MCU"
+    },
+    {
+      "title": "Git: Stash (Include Untracked)",
+      "command": "mcu-studio.git-stash",
+      "words": "stash save",
+      "group": "Herdr MCU"
+    },
+    {
+      "title": "Git: Pop Latest Stash",
+      "command": "mcu-studio.git-stash-pop",
+      "words": "stash pop apply",
+      "group": "Herdr MCU"
+    },
+    {
+      "title": "Git: Undo Last Commit",
+      "command": "mcu-studio.git-undo",
+      "words": "undo reset commit",
+      "group": "Herdr MCU"
+    },
+    {
+      "title": "GitHub: Checkout Pull Request\u2026",
+      "command": "mcu-studio.git-pr-checkout",
+      "words": "pull request pr checkout",
+      "group": "Herdr MCU"
+    }
+  ]
+}
